@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-notifications",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation notifications state layer — inbox model, realtime transport, delivery preferences and the Platform-capability adapter (state layer only, WS-J)",
   "license": "Apache-2.0",
   "type": "module",
@@ -58,10 +58,10 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/foundation-capabilities": "3.0.0-alpha.1",
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/foundation-ui": "3.0.0-alpha.1"
+    "@ottili/foundation-capabilities": "3.0.0-alpha.2",
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/foundation-ui": "3.0.0-alpha.2"
   },
   "peerDependencies": {
     "react": "^18.3.0 || ^19.0.0",
