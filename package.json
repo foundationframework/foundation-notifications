@@ -54,7 +54,7 @@
     "stage": "J"
   },
   "scripts": {
-    "build": "node ../../tooling/workspace/build-package.mjs",
+    "build": "node scripts/build-package.mjs",
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
@@ -69,9 +69,9 @@
   },
   "devDependencies": {
     "typescript": "5.7.2",
-    "react": "catalog:",
+    "react": "^19.3.0",
     "@types/react": "19.3.4",
-    "react-dom": "catalog:"
+    "react-dom": "^19.3.0"
   },
   "publishConfig": {
     "access": "public"
